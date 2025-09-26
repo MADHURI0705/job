@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Notifications</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+
+    .job-notification {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-left: 5px solid #28a745;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .job-title {
+      font-size: 1.4em;
+      font-weight: bold;
+    }
+
+    .tag {
+      background: #28a745;
+      color: #fff;
+      padding: 4px 10px;
+      font-size: 0.8em;
+      border-radius: 4px;
+    }
+
+    .job-details {
+      margin-top: 10px;
+      color: #555;
+    }
+
+    .apply-button {
+      margin-top: 15px;
+    }
+
+    .apply-button a {
+      background: #007bff;
+      color: #fff;
+      padding: 10px 15px;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+
+    .apply-button a:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Latest Job Notifications</h1>
+
+  <div class="job-notification">
+    <div class="job-header">
+      <div class="job-title">Frontend Developer</div>
+      <div class="tag">New</div>
+    </div>
+    <div class="job-details">
+      <p><strong>Company:</strong> TechNova Inc.</p>
+      <p><strong>Location:</strong> New York, NY</p>
+      <p><strong>Description:</strong> We are looking for a skilled frontend developer with experience in React.js and modern CSS frameworks.</p>
+    </div>
+    <div class="apply-button">
+      <a href="#">Apply Now</a>
+    </div>
+  </div>
+
+  <div class="job-notification">
+    <div class="job-header">
+      <div class="job-title">Data Analyst</div>
+      <div class="tag" style="background: #dc3545;">Urgent</div>
+    </div>
+    <div class="job-details">
+      <p><strong>Company:</strong> DataWiz Solutions</p>
+      <p><strong>Location:</strong> Remote</p>
+      <p><strong>Description:</strong> Analyze large datasets and help drive strategic decisions. Strong SQL and Python skills required.</p>
+    </div>
+    <div class="apply-button">
+      <a href="#">Apply Now</a>
+    </div>
+  </div>
+
+</body>
+</html>
